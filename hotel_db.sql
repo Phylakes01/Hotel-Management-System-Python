@@ -426,7 +426,7 @@ CREATE TABLE `users` (
 --
 
 INSERT INTO `users` (`id`, `username`, `password`, `role`, `full_name`, `email`, `phone`, `address`, `notify_email`, `notify_sms`, `default_view`, `created_at`) VALUES
-(1, 'Jasper@24', 'Jasper@24', 'admin', 'Jasper Boticario', 'jasperboticario1124@gmail.com', '+639123456789', 'Manila, Philippines', 0, 0, 'Front Desk', '2026-01-06 08:58:40');
+(1, 'admin', 'admin123', 'admin', 'Hotel Administrator', 'admin@example.com', '+10000000000', 'Demo City', 0, 0, 'Front Desk', '2026-01-06 08:58:40');
 
 -- --------------------------------------------------------
 

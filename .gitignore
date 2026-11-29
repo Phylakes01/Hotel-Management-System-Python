@@ -1,0 +1,7 @@
+email_config.json
+session.json
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
